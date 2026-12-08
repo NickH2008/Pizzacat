@@ -1,0 +1,107 @@
+main {
+    display: flex;
+
+    padding: 0;
+    background-color: var(--main-white);
+    width: 90%;
+
+    margin: 0 auto;
+}
+
+.left {
+    width: 40%;
+    height: 100vh;
+    display: flex;
+    min-width:600px ;
+    align-items: center;
+
+}
+
+
+.left form {
+    width: 70%;
+    height: 90%;
+    max-height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--main-red);
+    border-radius: 5rem;
+    padding: 2rem;
+    color: var(--main-white);
+    gap: 1rem;
+    position: relative;
+
+}
+.left form p{
+    font-size: 1.2rem;
+}
+.left form img{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.left form div{
+    display: flex;
+    width: 100%;
+    border-bottom: 1px solid var(--main-white);
+    align-items: center;
+    /*flex-direction: column;*/
+    /*gap: 0.5rem;*/
+}
+
+.left form div input[type="email"],
+.left form div input[type="password"]
+{
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1.3rem;
+    color: var(--main-white);
+
+}
+::placeholder {
+    color: var(--main-white);
+    opacity: 1; /* Firefox */
+}
+
+::-ms-input-placeholder { /* Edge 12 -18 */
+    color: var(--main-white);
+}
+.left form div input:focus{
+    outline: none;
+}
+
+.left form div button{
+    margin-left: auto;
+    padding: 0.2rem 1rem;
+    border: none;
+    background-color: var(--main-orange);
+    color: var(--main-white);
+    cursor: pointer;
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+}
+.left form div:last-child{
+    border: none;
+}
+.left form div:last-child label{
+    margin-left: 10px;
+}
+.right {
+    width: 60%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right img{
+    width: 50%;
+    height: 50%;
+    object-fit: contain;
+}

@@ -1,0 +1,416 @@
+.add-part {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.sections-control, .add-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+
+
+}
+
+.sections-control {
+    display: flex;
+    gap: 2rem;
+
+    border-bottom: 3px solid var(--main-red);
+
+}
+
+.sections-control h2 {
+    background: var(--main-white);
+    color: var(--main-red);
+    padding: 10px 20px;
+    font-weight: normal;
+    font-family: var(--logo-font);
+    cursor: pointer;
+    border: 3px solid var(--main-red);
+    border-bottom: 0;
+
+}
+
+.sections-control h2.active {
+    background: var(--main-red);
+    color: var(--main-white);
+}
+
+.add-container {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.add-container > div {
+
+
+  width: 100%;
+    height: 100%;
+    display: none;
+    padding-top: 50px;
+}
+
+.add-container div.active {
+    display: flex;
+}
+
+
+/*pizza size add part*/
+
+.add-size-part {
+    padding: 50px;
+    align-items: center;
+    flex-direction: column;
+}
+.pizza_example{
+    max-width: 100px;
+    max-height: 100px;
+}
+.size-example, .sauce-option-example {
+    border: 1px solid var(--main-black);
+    color: var(--main-black);
+    padding: 5px 10px;
+    cursor: pointer;
+    width: 100%;
+    min-width: 150px;
+    max-width: 230px;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.size-example span, .sauce-option-example span {
+    padding-left: 10px;
+    margin-left: auto;
+    color: #848484;
+    float: right;
+    width: 30%;
+    white-space: normal; /* allows wrapping */
+    word-wrap: break-word;
+}
+
+i {
+    font-style: normal;
+    width: 50%;
+    white-space: normal; /* allows wrapping */
+    word-wrap: break-word;
+}
+
+.size-example img, .sauce-option-example img {
+    margin-right: 10px;
+    height: 40px;
+    object-fit: contain;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    width: 90%;
+    max-width: 500px;
+}
+
+form input {
+    display: block;
+    width: 100%;
+}
+
+form input {
+    min-height: 1rem;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+form button {
+    padding: 10px 20px;
+    background: var(--main-red);
+    border: none;
+    color: var(--main-white);
+    font-family: var(--logo-font);
+    font-size: 1rem;
+}
+
+.add-pizza-part {
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+/*sauce add*/
+.add-sauce-part {
+    padding-top: 50px;
+}
+
+.add-sauce-form {
+    width: 30%;
+    height: 100%;
+}
+
+.sauce-example {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sauce-example-image {
+    width: 40vw;
+    height: 40vw;
+    max-width: 500px;
+    max-height: 500px;
+    position: relative;
+}
+
+.sauce-example-image img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+}
+
+
+/*add ingredient*/
+
+.customizePizza-menu-part {
+    padding: 100px 30px;
+    width: 30%;
+    height: 100%;
+    background-color: var(--main-white);
+    border-left: 1px solid var(--main-black);
+    overflow-y: scroll;
+}
+
+.customizePizza-menu-part h4 {
+    font-family: var(--logo-font);
+    color: var(--main-red);
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--main-red);
+    padding-bottom: 10px;
+}
+
+.customizePizza-image-part p {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.size-part, .sauce-part {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sauce-part input[type="radio"] + label {
+    width: 200px;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+input[type="radio"] + label {
+    border: 1px solid var(--main-black);
+    color: var(--main-black);
+    padding: 5px 10px;
+    cursor: pointer;
+    width: 100%;
+    min-width: 150px;
+    max-width: 230px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+input[type="radio"] + label span {
+    padding-left: 10px;
+    margin-left: auto;
+    color: #848484;
+    float: right;
+}
+
+
+input[type="radio"] + label img {
+    margin-right: 10px;
+    height: 100%;
+    object-fit: contain;
+}
+
+input[type="radio"]:checked + label {
+    border: 2px solid var(--main-red);
+    color: var(--main-red);
+    background-color: var(--main-white);
+}
+
+.ingredient-part {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    overflow-y: scroll;
+}
+.add-sauce-form .ingredient{
+    height: auto;
+}
+.add-sauce-form .ingredient-info img{
+    height: 50px;
+}
+.ingredient {
+    width: 100%;
+    padding: 10px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--main-black);
+    margin-bottom: 10px;
+    justify-content: space-between;
+    /*flex-wrap: wrap;*/
+}
+
+.ingredient div {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.ingredient label {
+    margin-right: auto;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    /*justify-content: center;*/
+}
+
+.ingredient .price {
+    height: 100%;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: #848484;
+
+}
+
+.ingredient input {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    margin: 0 10px;
+    text-align: center;
+
+}
+
+.ingredient input[type="number"]::-webkit-inner-spin-button,
+.ingredient input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.ingredient input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.remove-ingredient {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.remove-ingredient.stop {
+    background-color: transparent;
+    border: lightgray 1px solid;
+    --main-red: lightgray;
+    pointer-events: none;
+}
+
+.remove-ingredient.remove {
+    background-color: transparent;
+    border: var(--main-red) 1px solid;
+
+}
+
+.add-ingredient {
+    width: 30px;
+    height: 30px;
+
+    padding: 0;
+
+}
+
+.ingredient label img {
+    height: 50px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    border: 1px solid var(--main-black);
+    resize: none;
+}
+
+#pizza_name {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--main-black);
+}
+
+#pizza_name_label {
+    margin-bottom: 10px;
+    display: block;
+}
+
+#comment_label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+button, #cancel {
+    width: 100%;
+    height: 60px;
+    background-color: var(--main-red);
+    color: var(--main-white);
+    border: none;
+    cursor: pointer;
+}
+
+#cancel {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-white);
+    color: var(--main-red);
+    border: 1px solid var(--main-red);
+    font-family: var(--logo-font);
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+button[type="submit"] {
+    float: right;
+    font-family: var(--logo-font);
+    font-size: 1.2rem;
+
+}

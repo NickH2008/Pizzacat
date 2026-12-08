@@ -1,0 +1,332 @@
+.add-part {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.sections-control, .add-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+
+
+}
+
+.sections-control {
+    display: flex;
+    gap: 2rem;
+
+    border-bottom: 3px solid var(--main-red);
+
+}
+
+.sections-control h2 {
+    background: var(--main-white);
+    color: var(--main-red);
+    padding: 10px 20px;
+    font-weight: normal;
+    font-family: var(--logo-font);
+    cursor: pointer;
+    border: 3px solid var(--main-red);
+    border-bottom: 0;
+
+}
+
+.sections-control h2.active {
+    background: var(--main-red);
+    color: var(--main-white);
+}
+
+.edit-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    max-width: 1300px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.edit-container > div {
+    justify-content: center;
+    align-items: flex-start;
+    display: none;
+    padding-top: 50px;
+    width: 100%;
+    gap: 2rem;
+
+}
+
+.edit-container div.active {
+    display: flex;
+}
+
+
+/*pizza size add part*/
+
+.edit-size-part {
+
+    /*align-items: center;*/
+    flex-wrap: wrap;
+
+}
+
+.size {
+    width: 45%;
+    max-width: 300px;
+    height: 50px;
+    display: flex;
+    border: 2px solid var(--main-red);
+    background-color: var(--main-white);
+}
+
+.size img {
+    height: 100%;
+    width: 25%;
+    object-fit: contain;
+}
+
+.size-info {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.edits {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.edits button {
+    width: 20px;
+    height: 20px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.edits button svg {
+    height: 100%;
+    width: 100%;
+}
+
+
+/*sauce add*/
+.edit-sauce-part {
+    padding-top: 50px;
+    flex-wrap: wrap;
+}
+
+.sauce {
+    width: 45%;
+    max-width: 150px;
+    height: 250px;
+    border: 2px solid var(--main-red);
+    background-color: var(--main-white);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sauce-image {
+    width: 100%;
+    height: 100px;
+}
+
+.sauce img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.sauce-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sauce .edits {
+    width: 100%;
+    height: auto;
+}
+
+
+.size-edit-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    flex-direction: column;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: var(--main-white);
+    padding: 1rem;
+}
+
+.size-edit-container input {
+    padding: 0.5rem;
+}
+
+.size-edit-container div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.size-edit-container div button {
+    background: var(--main-red);
+    height: 40px;
+    width: 45%;
+    border: none;
+    color: var(--main-white);
+    cursor: pointer;
+}
+
+
+
+.sauce-edit-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    flex-direction: column;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: var(--main-white);
+    padding: 1rem;
+}
+.sauce-edit-container img{
+    width: 100%;
+    object-fit: contain;
+}
+.sauce-edit-container button {
+    background: var(--main-red);
+    height: 40px;
+    width: 100%;
+    border: none;
+    color: var(--main-white);
+    cursor: pointer;
+}
+
+.sauce-edit-container input {
+    padding: 0.5rem;
+}
+
+.sauce-edit-container div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.sauce-edit-container div button {
+    background: var(--main-red);
+    height: 40px;
+    width: 45%;
+    border: none;
+    color: var(--main-white);
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+.edit-ingredient-part {
+flex-wrap: wrap;
+}
+.ingredient{
+    width: 45%;
+    max-width: 400px;
+    height: 300px;
+    border: 2px solid var(--main-red);
+    background-color: var(--main-white);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ingredient-image {
+    width: 100%;
+    height: 200px;
+}
+.ingredient-info{
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ingredient-icon-image{
+    width: 50px;
+    height: 50px;
+}
+.ingredient img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.ingredient .edits {
+
+    height: 100%;
+}
+
+.ingredient-edit-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background: var(--main-white);
+    padding: 1rem;
+}
+.ingredient-edit-container img{
+    width: 100%;
+    object-fit: contain;
+}
+.ingredient-edit-container button {
+    background: var(--main-red);
+    height: 40px;
+    width: 100%;
+    border: none;
+    color: var(--main-white);
+    cursor: pointer;
+}
+
+.ingredient-edit-container input {
+    padding: 0.5rem;
+}
+.ingredient-edit-left-container{
+width: 200px;
+    height: 100%;
+}
+.ingredient-edit-right-container{
+    width: 400px;
+    height: 100%;
+    border: 2px solid var(--main-red);
+}
+
+.ingredient-edit-container .ingredient-edit{
+    justify-content: space-between;
+}
+.ingredient-edit-container .ingredient-edit button {
+    background: var(--main-red);
+    height: 40px;
+    width: 45%;
+    border: none;
+    color: var(--main-white);
+    cursor: pointer;
+}

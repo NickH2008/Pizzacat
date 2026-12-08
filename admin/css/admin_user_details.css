@@ -1,0 +1,187 @@
+main {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 90%;
+}
+main>h1{
+    margin: 2rem 0;
+    font-family: var(--logo-font);
+    font-size: 4rem;
+    font-weight:normal;
+
+
+}
+.order-summary {
+    margin-top: 2rem;
+    border-top: 1px solid var(--main-black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid gray;
+    transform: rotate(0deg);
+    transition: all 0.3s ease;
+}
+
+details[open] .triangle {
+    transform: rotate(180deg);
+}
+
+.order-details {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+details[open]{
+    border-bottom: 1px solid var(--main-black);
+    padding-bottom: 1rem;
+}
+/*details::details-content{*/
+/*    blocK-size: 0;*/
+/*    transition: block-size 0.3s ease;*/
+/*}*/
+
+/*details[open]::details-content{*/
+/*    block-size: auto;*/
+/*}*/
+.pizza {
+    width: 100%;
+    height: 200px;
+    display: flex;
+
+    align-items: center;
+    border-bottom: 1px solid var(--main-black);
+    padding: 2rem 0;
+    overflow: hidden;
+
+
+}
+.pizza:last-child{
+    border-bottom: none;
+}
+
+.pizza .pizza-image {
+    width: 100px;
+    height: 100px;
+
+}
+
+.pizza .pizza-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.pizza .pizza-text {
+    padding: 0 1rem;
+}
+
+.pizza-text .price {
+    font-family: var(--logo-font);
+}
+
+.pizza-id {
+    margin-left: auto;
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 2rem 2rem 2rem;
+    min-width: 350px;
+    max-width: 90vw;
+    width: 80%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.close-btn {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    font-size: 2rem;
+    color: #b13c00;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modal-title {
+    color: var(--main-red, #b13c00);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    font-family: var(--logo-font), sans-serif;
+    font-weight: bold;
+    text-align: left;
+}
+
+.modal-underline {
+    height: 3px;
+    background: var(--main-red, #b13c00);
+    margin-bottom: 2rem;
+    margin-left: 0;
+    border-radius: 2px;
+}
+
+#changeEmailForm{
+    margin-top: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+form input {
+    padding: 0.8rem 1rem;
+    border: 1.5px solid #eee;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    font-family: var(--main-font), sans-serif;
+}
+
+.modal-change-btn {
+    background: var(--main-red, #b13c00);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 1rem 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s;
+    font-family: var(--main-font), sans-serif;
+}
+
+.modal-change-btn:hover {
+    background: #a12a00;
+}

@@ -1,0 +1,218 @@
+.contact-header{
+    text-align: center;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.contact-header h1 {
+    font-size: 4.5rem;
+    padding-top: 10rem;
+}
+
+.contact-header p{
+    margin-top: 15px;
+    font-size: 2rem;
+}
+
+.bericht-box{
+    background-color: var(--main-red);
+    width: 100%;
+    height: auto;
+    padding-bottom: 2rem;
+    position: relative;
+}
+
+.bericht-box h2{
+    font-size: 4rem;
+    color: var(--main-white);
+    margin: 0 auto;
+    width: 77%;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.button-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    padding-left: 11.3vw;
+}
+
+.button-container button {
+    padding: 1rem 2rem;
+    font-size: 1.6rem;
+    border: none;
+    cursor: pointer;
+    background-color: darkred;
+    opacity: 0.5;
+    color: var(--main-black);
+    font-weight: bold;
+}
+
+.button-container button.active {
+    background-color: var(--main-white);
+    color: var(--main-black);
+    opacity: 1;
+}
+
+.questions-content {
+    text-align: center;
+    font-size: 1.8rem;
+    color: var(--main-white);
+    padding: 2rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.contact-form label {
+    font-size: 1.8rem;
+    color: var(--main-white);
+}
+
+.contact-form input {
+    width: 80%;
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 10px;
+}
+
+.perscontact{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.perscontact h1{
+    font-size: 3rem;
+    margin-top: 5rem;
+}
+
+.perscontact h2{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 5rem;
+}
+
+.perscontact p{
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+.endP{
+    margin-bottom: 5rem;
+}
+
+.image-h1{
+    text-align: center;
+}
+
+#vraag {
+    width: 80%;
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 10px;
+    height: 20rem;
+}
+
+#send-knop{
+    display: block;
+    margin: 0 auto;
+    width: 20rem;
+    height: 3rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    border: none;
+    color: var(--main-black);
+    font-weight: bold;
+    font-size: 1.6rem;
+    cursor: pointer;
+    background-color: var(--main-white);
+}
+
+@media only screen and (max-width: 600px) {
+    .contact-header h1 {
+        font-size: 3rem;
+        padding-top: 4rem;
+    }
+
+    .contact-header p {
+        font-size: 1.3rem;
+    }
+
+    .side-cat {
+        width: 40%;
+    }
+
+    .bericht-box h2 {
+        font-size: 3rem;
+    }
+
+    .button-container button {
+        font-size: 0.9rem;
+    }
+
+    .contact-form label{
+        font-size: 1.6rem;
+    }
+
+    .contact-header {
+        max-width: 380px;
+    }
+
+    .contact-form input{
+        font-size: 1.4rem;
+        width: 90%;
+    }
+
+    .perscontact h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .perscontact h2 {
+        font-size: 1.7rem;
+        text-align: center;
+    }
+
+    .perscontact p{
+        font-size: 1.2rem;
+        max-width: 370px;
+        padding-left: 10%;
+        text-align: center;
+    }
+
+    .drawn-cat{
+        margin-bottom: 2rem;
+    }
+}
+
+@media only screen and (min-width: 601px) and (max-width: 800px) {
+    .perscontact h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .perscontact h2 {
+        font-size: 1.7rem;
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    .perscontact p{
+        font-size: 1.2rem;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .drawn-cat{
+        margin-bottom: 2rem;
+    }
+}

@@ -1,0 +1,81 @@
+main {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-bottom: 10rem;
+
+
+}
+
+.incomes {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.incomes div {
+    width: 20%;
+    height: 150px;
+    background-color: var(--main-red);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-white);
+}
+
+.incomes div h1 {
+    font-size: 4.5rem;
+    font-family: var(--logo-font);
+
+    max-width: 100%; /* or whatever fits your layout */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+
+}
+
+.incomes div p {
+    font-size: 1.2rem;
+}
+
+.incomes div img {
+    width: 100px;
+    height: 100px;
+}
+
+.income_chart {
+    border: 1px solid black;
+}
+
+.income_chart canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.locations {
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.location {
+    border: 1px solid black;
+    padding: 1rem;
+    width: 45%;
+    min-width: 200px;
+}
+
+.earnings {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}

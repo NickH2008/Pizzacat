@@ -1,0 +1,257 @@
+.content-container {
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+    min-height: 100vh;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.bestelling {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.bestelling h1 {
+    font-size: 4rem;
+    font-weight: 400;
+    border-bottom: 3px solid black;
+}
+
+.item {
+    max-width: 750px;
+    display: flex;
+    border-bottom: 3px solid black;
+    padding-bottom: 2rem;
+    gap: 3rem;
+}
+
+.item img {
+    object-fit: cover;
+    height: 15vh;
+    width: 15vh;
+}
+
+.item p {
+    font-size: 1.2rem;
+}
+
+.item h2 {
+    font-size: 2rem;
+}
+
+.totalprice {
+    display: flex;
+    font-size: 2rem;
+    border-bottom: 3px solid black;
+    gap: 40%;
+    padding-bottom: 2rem;
+    margin-bottom: 5rem;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+
+}
+
+.quantity-control svg {
+    cursor: pointer;
+    width: 2rem;
+    height: 2rem;
+}
+
+.quantity-control .quantity {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+form p {
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+input[type="text"] {
+    width: 100%;
+    margin-bottom: 0.3rem;
+}
+
+form input {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    margin: 0.6rem;
+}
+
+#email{
+    width: 100%;
+}
+
+form .name-container {
+    display: flex;
+    gap: 0.2rem;
+}
+
+form .name-container input[type="text"] {
+    width: 33%;
+}
+
+.checkboxes {
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
+
+.payment-methods {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.payment {
+    max-width: 50%;
+}
+
+#payment-form {
+    position: sticky;
+    top: 8rem;
+}
+
+.payment-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    height: 100px;
+    border: 2px solid black;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+input[type="radio"]:checked + .payment-box {
+    background-color: #d1ffd1;
+    border: 2px dodgerblue solid;
+}
+
+.payment-box img {
+    object-fit: contain;
+    width: 100%;
+    height: 70%;
+    margin-bottom: 0.5rem;
+}
+
+.payment-box:hover {
+    background-color: #e0e0e0;
+}
+
+.payment-methods input {
+    display: none;
+}
+
+#bank-options {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.continue-button {
+    width: 100%;
+    background-color: orange;
+    color: black;
+    border: none;
+    padding: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+
+#select-bank {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    border: 2px solid black;
+    background-color: #f9f9f9;
+}
+
+.item button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-red);
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.pizza_amount{
+    max-width: 5%;
+    border: none;
+    margin: 0.3rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    min-width: 1.4rem;
+    text-align: center;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+@media only screen and (max-width: 1414px) {
+    .content-container {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 5rem;
+    }
+
+    .payment{
+        max-width: 90%;
+        width: 90%;
+    }
+
+    .totalprice{
+        margin-bottom: 0;
+    }
+}
+
+@media only screen and (max-width: 750px) {
+    .item {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .totalprice{
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .quantity-control {
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    .bestelling h1{
+        font-size: 3rem;
+    }
+
+    .item:not(:first-child) {
+        margin-top: 2rem;
+    }
+
+    #payment-form {
+        margin-top: -4rem;
+    }
+}

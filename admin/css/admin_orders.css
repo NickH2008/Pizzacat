@@ -1,0 +1,157 @@
+main {
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+main > h1 {
+    font-family: var(--logo-font);
+    color: var(--main-red);
+    margin: 2rem 0;
+    border-bottom: 3px solid var(--main-red);
+}
+
+form {
+    width: 90%;
+    height: 70px;
+    margin: 0 auto;
+}
+
+form input {
+    width: 100%;
+    height: 100%;
+    font-size: 1.3rem;
+    padding-left: 1rem;
+    border-radius: 5rem;
+    border: none;
+    outline: none;
+    background-color: #e1e1e1;
+    /*color: var(--main-white);*/
+    font-family: var(--logo-font);
+}
+.orders-container{
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+.order-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #e6e5e5;
+
+
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid gray;
+    transform: rotate(0deg);
+    transition: all 0.3s ease;
+}
+
+details[open] .triangle {
+    transform: rotate(180deg);
+}
+
+.order-details {
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease;
+}
+
+.orderInfo{
+    display: flex;
+    padding-top: 30px;
+
+}
+.orderInfo div{
+    width: 50%;
+}
+details[open]{
+    border-bottom: 1px solid var(--main-black);
+    padding-bottom: 1rem;
+}
+/*details::details-content{*/
+/*    blocK-size: 0;*/
+/*    transition: block-size 0.3s ease;*/
+/*}*/
+
+/*details[open]::details-content{*/
+/*    block-size: auto;*/
+/*}*/
+.pizza {
+    width: 100%;
+    height: 200px;
+    display: flex;
+
+    align-items: center;
+    border-bottom: 1px solid var(--main-black);
+    padding: 2rem 0;
+    overflow: hidden;
+
+
+}
+.pizza:last-child{
+    border-bottom: none;
+}
+
+.pizza .pizza-image {
+    width: 100px;
+    height: 100px;
+
+}
+
+.pizza .pizza-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.pizza .pizza-text {
+    padding: 0 1rem;
+}
+
+.pizza-text .price {
+    font-family: var(--logo-font);
+}
+
+.pizza-id {
+    margin-left: auto;
+}
+.order-summary {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* space between items */
+    cursor: pointer; /* summary usually clickable */
+    white-space: nowrap; /* prevent wrapping */
+}
+.order_date{
+
+}
+.order_id,
+.order_date,
+.order_total_price,
+.order_deal_type {
+    flex: 0 0 auto; /* natural width */
+    white-space: nowrap;
+    margin: 0 1rem;
+}
+
+.order_user {
+    flex: 1 1 auto;  /* grow and shrink, take available space */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; /* no wrapping */
+}
+
+.triangle {
+    flex: 0 0 auto;
+    margin-left: auto; /* push to far right */
+    /* your existing styles for .triangle */
+}
