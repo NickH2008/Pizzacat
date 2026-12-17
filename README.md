@@ -31,3 +31,11 @@ HTML
 CSS
 
 JavaScript
+
+
+Made By:
+
+    Nick
+    Daan
+    Xavier
+    Yoseph
