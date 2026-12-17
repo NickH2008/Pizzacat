@@ -8,29 +8,29 @@ The application uses a modular structure to keep different parts of the project 
 
 Project Structure:
 
-admin/ – Administration-related components.
+    admin/ – Administration-related components.
 
-api/ – API functionality.
+    api/ – API functionality.
 
-public/ – Public-facing application resources.
+    public/ – Public-facing application resources.
 
-sql/ – Database-related files.
+    sql/ – Database-related files.
 
-src/ – Application source code.
+    src/ – Application source code.
 
-view/ – View components and partials.
+    view/ – View components and partials.
 
 Technologies:
 
-PHP
+    PHP
 
-SQL
+    SQL
 
-HTML
+    HTML
 
-CSS
+    CSS
 
-JavaScript
+    JavaScript
 
 
 Made By:
